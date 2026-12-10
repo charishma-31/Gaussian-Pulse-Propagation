@@ -39,6 +39,7 @@ If a Gaussian pulse is input to a linear system with a Gaussian impulse response
 
 **Required Calculations:**
 <img width="1548" height="298" alt="image" src="https://github.com/user-attachments/assets/b2fb676a-afb0-48ef-914b-309b2ea38a17" />
+![Uploading image.png…]()
 
 
 ## Layout
@@ -61,6 +62,7 @@ Place and connect the following components:
 ## Analysis
 Compare the simulation results with the theoretical calculations and discuss any observed differences.
 
+<img width="1087" height="1446" alt="image" src="https://github.com/user-attachments/assets/3c7e75d2-12bd-444f-a961-cbe0b68c942f" />
 
 ---
  Results to Record
